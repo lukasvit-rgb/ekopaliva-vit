@@ -425,3 +425,12 @@ select:disabled { appearance: none; background: transparent; border-color: trans
   .volba-radio label { width: 100%; }
 }
 .zaskrt input[type="checkbox"], .volba-radio input[type="radio"] { width: 1.25rem; height: 1.25rem; flex: none; accent-color: var(--zelena); }
+
+/* ── časté dotazy ── */
+.dotazy { margin-top: 2rem; border-top: 1px solid var(--cara); max-width: 48rem; }
+.dotazy details { border-bottom: 1px solid var(--cara); }
+.dotazy summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 1rem; padding: 1.125rem 0; font-weight: 500; font-size: 1.0625rem; }
+.dotazy summary::-webkit-details-marker { display: none; }
+.dotazy summary::after { content: "+"; color: var(--zelena); font-size: 1.25rem; line-height: 1; transition: transform 0.2s var(--ease, ease); }
+.dotazy details[open] summary::after { transform: rotate(45deg); }
+.dotazy details p { margin: 0 0 1.25rem; color: var(--kura-2); max-width: 40rem; }
