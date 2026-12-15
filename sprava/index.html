@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Administrace | Ekopaliva Vít</title>
+<link rel="icon" href="/ekopaliva-vit/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/ekopaliva-vit/assets/web.css?v=30adbf38">
+<link rel="stylesheet" href="/ekopaliva-vit/assets/sprava.css?v=30adbf38">
+</head>
+<body class="adm">
+<div style="background:#a3d65c;color:#17241b;font:500 14px/1.4 Geist,system-ui,sans-serif;padding:8px 16px;text-align:center">Zkušební verze webu. Poptávka a administrace cen tady zatím neodesílají, fungovat budou až na ostrém webu.</div>
+
+<main class="adm-prihlaseni" id="prihlaseni">
+  <form class="adm-prihlaseni__okno" id="prihlaseni-form">
+    <p class="adm-logo">Ekopaliva Vít <span>administrace</span></p>
+    <h1>Přihlášení</h1>
+    <label class="pole">Uživatelské jméno<input type="text" name="jmeno" autocomplete="username" autocapitalize="none" required></label>
+    <label class="pole">Heslo<input type="password" name="heslo" autocomplete="current-password" required></label>
+    <button type="submit" class="tlacitko adm-tl adm-tl--hlavni tlacitko--plne">Přihlásit</button>
+    <p class="adm-zprava" id="prihlaseni-zprava" role="status" aria-live="polite"></p>
+  </form>
+</main>
+
+<div class="adm-aplikace" id="aplikace" hidden>
+  <header class="adm-lista">
+    <p class="adm-logo">Ekopaliva Vít <span>administrace</span></p>
+    <a class="adm-lista__web" href="/ekopaliva-vit/" target="_blank" rel="noopener">Zobrazit web</a>
+    <span class="adm-lista__uzivatel" id="uzivatel"></span>
+    <button type="button" class="adm-lista__odhlasit" id="odhlasit">Odhlásit</button>
+  </header>
+  <nav class="adm-menu" aria-label="Sekce">
+    <p class="adm-menu__nadpis">Ceník zboží</p>
+    <a href="#drevo" data-sekce="drevo">Palivové dřevo</a><a href="#brikety" data-sekce="brikety">Brikety</a><a href="#pelety" data-sekce="pelety">Pelety</a><a href="#doplnky" data-sekce="doplnky">Doplňky</a><a href="#ostatni" data-sekce="ostatni">Záloha a služby</a>
+  </nav>
+  <main class="adm-obsah">
+    <div class="adm-hlava">
+      <h1 id="nadpis-sekce">Palivové dřevo</h1>
+      <p class="adm-platnost" id="platnost"></p>
+    </div>
+    <p class="adm-oznameni" id="oznameni" role="status" aria-live="polite" hidden></p>
+    <div class="adm-tabulka">
+      <table>
+        <thead><tr><th scope="col">Položka</th><th scope="col">Jednotka</th><th scope="col" class="adm-cislo">Cena s DPH</th><th scope="col"><span class="skryte">Akce</span></th></tr></thead>
+        <tbody id="polozky"></tbody>
+      </table>
+    </div>
+    <p class="adm-napoveda">Cenu změníte tlačítkem Upravit. Po uložení bude nová cena na webu i v kalkulačce do dvou minut.</p>
+  </main>
+</div>
+
+<script>window.SEKCE = {"drevo":"Palivové dřevo","brikety":"Brikety","pelety":"Pelety","doplnky":"Doplňky","ostatni":"Záloha a služby"};</script>
+<script src="/ekopaliva-vit/assets/sprava.js?v=30adbf38" defer></script>
+</body>
+</html>
