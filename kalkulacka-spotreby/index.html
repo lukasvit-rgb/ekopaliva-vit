@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalkulačka spotřeby dřeva, briket a pelet na zimu | Ekopaliva Vít</title>
+<meta name="description" content="Spočítejte si, kolik dřeva, briket nebo pelet spálíte za rok a kolik to bude stát. Porovnání tvrdého a měkkého dřeva, briket a pelet podle ceny za teplo.">
+<link rel="canonical" href="https://www.ekopaliva-vit.cz/kalkulacka-spotreby/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="Ekopaliva Vít">
+<meta property="og:title" content="Kalkulačka spotřeby dřeva, briket a pelet na zimu | Ekopaliva Vít">
+<meta property="og:description" content="Spočítejte si, kolik dřeva, briket nebo pelet spálíte za rok a kolik to bude stát. Porovnání tvrdého a měkkého dřeva, briket a pelet podle ceny za teplo.">
+<meta property="og:url" content="https://www.ekopaliva-vit.cz/kalkulacka-spotreby/">
+<meta property="og:image" content="https://www.ekopaliva-vit.cz/assets/og.jpg">
+<meta name="theme-color" content="#17432a">
+<link rel="icon" href="/ekopaliva-vit/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/ekopaliva-vit/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="stylesheet" href="/ekopaliva-vit/assets/web.css?v=ed642800">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Úvod","item":"https://www.ekopaliva-vit.cz/"},{"@type":"ListItem","position":2,"name":"Kalkulačka spotřeby","item":"https://www.ekopaliva-vit.cz/kalkulacka-spotreby/"}]}</script>
+</head>
+<body class="">
+<div style="background:#a3d65c;color:#17241b;font:500 14px/1.4 Geist,system-ui,sans-serif;padding:8px 16px;text-align:center">Zkušební verze webu. Poptávka a administrace cen tady zatím neodesílají, fungovat budou až na ostrém webu.</div>
+<a class="preskocit" href="#obsah">Přejít na obsah</a>
+<header class="hlavicka">
+  <div class="hlavicka__in">
+    <a class="znacka" href="/ekopaliva-vit/" aria-label="Ekopaliva Vít, úvodní stránka"><svg class="plamen" viewBox="0 0 24 32" aria-hidden="true"><path d="M12 1c1 6-6 9-6 17a6 6 0 0 0 12 0c0-3-1.5-5-3-7 0 3-1 4-2.5 4C14 11 13 6 12 1Z" fill="#e2462b"/><path d="M12.5 16c.4 2.6-2.5 3.8-2.5 6.6a2.5 2.5 0 0 0 5 0c0-1.4-.7-2.4-1.3-3.2 0 1.2-.4 1.6-1 1.6.6-1.8.3-3.4-.2-5Z" fill="#f6c453"/></svg><span>Ekopaliva Vít</span></a>
+    <nav class="menu" aria-label="Hlavní menu"><a href="/ekopaliva-vit/palivove-drevo/">Dřevo</a><a href="/ekopaliva-vit/brikety/">Brikety</a><a href="/ekopaliva-vit/pelety/">Pelety</a><a href="/ekopaliva-vit/cenik/">Ceník</a><a href="/ekopaliva-vit/doprava/">Doprava</a><a href="/ekopaliva-vit/kontakt/">Kontakt</a></nav>
+    <a class="tlacitko tlacitko--uhel hlavicka__tel" href="tel:+420608827301">Zavolat 608 827 301</a>
+    <button class="menu-prepinac" type="button" aria-expanded="false" aria-controls="mobilni-menu">Menu</button>
+  </div>
+  <nav id="mobilni-menu" class="mobilni-menu" aria-label="Menu na mobilu" hidden><a href="/ekopaliva-vit/palivove-drevo/">Dřevo</a><a href="/ekopaliva-vit/brikety/">Brikety</a><a href="/ekopaliva-vit/pelety/">Pelety</a><a href="/ekopaliva-vit/cenik/">Ceník</a><a href="/ekopaliva-vit/doprava/">Doprava</a><a href="/ekopaliva-vit/kontakt/">Kontakt</a><a href="/ekopaliva-vit/poptavka/">Poptávka a kalkulačka</a></nav>
+</header>
+<main id="obsah">
+
+<section class="hlava-stranky hlava-stranky--uzka">
+  <div class="obal">
+    <h1>Kolik paliva spálíte za rok</h1>
+    <p class="perex">Zadejte svůj dům a čím topíte. Kalkulačka odhadne roční spotřebu dřeva, briket nebo pelet a porovná, co vás vyjde nejlevněji.</p>
+  </div>
+</section>
+
+<section class="pruh pruh--tesny">
+  <div class="obal spotreba">
+    <form class="spotreba__volby" id="spotreba" novalidate>
+      <fieldset class="krok">
+        <legend>Váš dům</legend>
+        <label class="pole"><span>Jaký je to dům</span><select name="dum"><option value="nizkoenergeticky">Nízkoenergetický dům</option><option value="novostavba">Novostavba po roce 2010</option><option value="zatepleny" selected>Starší dům, zateplený, nová okna</option><option value="devadesatky">Dům z let 1990–2010, nezateplený</option><option value="nezatepleny">Dům ze 60. až 80. let, nezateplený</option><option value="stary">Starý dům nebo chalupa z kamene či cihel</option></select></label>
+        <label class="pole pole--kratke"><span>Vytápěná plocha v m²</span><input type="number" name="plocha" min="10" max="1000" step="5" value="120" inputmode="numeric"></label>
+        <p class="pole__nadpis" id="poloha-nadpis">Kde stojí</p>
+        <div class="volba-radio" role="radiogroup" aria-labelledby="poloha-nadpis"><label><input type="radio" name="poloha" value="nizina"> Brno a nižší polohy</label><label><input type="radio" name="poloha" value="vrchovina" checked> Tišnovsko a Blanensko</label><label><input type="radio" name="poloha" value="vysocina"> Vysočina nad 500 m</label></div>
+      </fieldset>
+      <fieldset class="krok">
+        <legend>Jak topíte</legend>
+        <label class="pole"><span>Čím topíte</span><select name="spotrebic"><option value="kotel" selected>Zplyňovací kotel na dřevo</option><option value="kotel-stary">Starší kotel na dřevo (prohořívací)</option><option value="kamna">Krbová kamna nebo krbová vložka</option><option value="kachlova">Kachlová nebo akumulační kamna</option><option value="krb">Otevřený krb bez dvířek</option><option value="pelety-kotel">Peletový kotel</option><option value="pelety-kamna">Peletová kamna</option></select></label>
+        <div class="volba-radio volba-radio--sloupec" role="radiogroup" aria-label="Kolik domu tím vytopíte"><label><input type="radio" name="rezim" value="cely" checked> Vytápím tím celý dům</label><label><input type="radio" name="rezim" value="vetsina"> Kamna vytopí většinu domu</label><label><input type="radio" name="rezim" value="vecer"> Přitápím každý večer</label><label><input type="radio" name="rezim" value="obcas"> Přitápím jen občas</label><label><input type="radio" name="rezim" value="chalupa"> Chalupa na víkendy</label></div>
+        <label class="zaskrt"><input type="checkbox" name="voda"> Ohřívám tím i teplou vodu</label>
+        <label class="pole pole--kratke" id="voda-osob" hidden><span>Kolik vás doma bydlí</span><input type="number" name="osob" min="1" max="12" step="1" value="4" inputmode="numeric"></label>
+      </fieldset>
+    </form>
+
+    <aside class="spotreba__vysledek" aria-labelledby="vysledek-nadpis">
+      <h2 id="vysledek-nadpis">Odhad na jeden rok</h2>
+      <div id="spotreba-vysledek" aria-live="polite">
+    <p class="spotreba__hlavni"><strong>8,5 prm</strong> tvrdého dřeva za rok</p>
+    <p class="spotreba__teplo">Dům potřebuje asi 13 200 kWh tepla. Zplyňovací kotel na dřevo z paliva využije zhruba 85 %.</p>
+    
+    <h3 class="spotreba__mezinadpis">Stejné teplo z jiných paliv</h3>
+    <ol class="srovnani">
+      <li class="srovnani__radek srovnani__radek--nej">
+        <span class="srovnani__nazev">Tvrdé dřevo sypané</span>
+        <span class="srovnani__mnozstvi">13 sprm</span>
+        <span class="srovnani__cena">22 500 Kč</span>
+        <span class="srovnani__pruh" aria-hidden="true"><span style="width:55.7%"></span></span>
+        <a class="srovnani__odkaz" href="/ekopaliva-vit/poptavka/?zbozi=tvrde-sypane-33&jednotka=sprm&mnozstvi=14">Poptat<span class="skryte"> tvrdé dřevo sypané</span></a>
+      </li>
+      <li class="srovnani__radek">
+        <span class="srovnani__nazev">Měkké dřevo sypané</span>
+        <span class="srovnani__mnozstvi">19 sprm</span>
+        <span class="srovnani__cena">26 200 Kč</span>
+        <span class="srovnani__pruh" aria-hidden="true"><span style="width:64.9%"></span></span>
+        <a class="srovnani__odkaz" href="/ekopaliva-vit/poptavka/?zbozi=mekke-sypane-33&jednotka=sprm&mnozstvi=19">Poptat<span class="skryte"> měkké dřevo sypané</span></a>
+      </li>
+      <li class="srovnani__radek">
+        <span class="srovnani__nazev">Tvrdé dřevo v paletě</span>
+        <span class="srovnani__mnozstvi">8,5 prm, asi 6 palet</span>
+        <span class="srovnani__cena">27 700 Kč</span>
+        <span class="srovnani__pruh" aria-hidden="true"><span style="width:68.6%"></span></span>
+        <a class="srovnani__odkaz" href="/ekopaliva-vit/poptavka/?zbozi=tvrde-skladane-33&jednotka=paleta&mnozstvi=6">Poptat<span class="skryte"> tvrdé dřevo v paletě</span></a>
+      </li>
+      <li class="srovnani__radek">
+        <span class="srovnani__nazev">Měkké dřevo v paletě</span>
+        <span class="srovnani__mnozstvi">12 prm, asi 8 palet</span>
+        <span class="srovnani__cena">31 500 Kč</span>
+        <span class="srovnani__pruh" aria-hidden="true"><span style="width:78.1%"></span></span>
+        <a class="srovnani__odkaz" href="/ekopaliva-vit/poptavka/?zbozi=mekke-skladane-33&jednotka=paleta&mnozstvi=8">Poptat<span class="skryte"> měkké dřevo v paletě</span></a>
+      </li>
+      <li class="srovnani__radek">
+        <span class="srovnani__nazev">Brikety RUF HARD</span>
+        <span class="srovnani__mnozstvi">3,3 t, asi 3 palety</span>
+        <span class="srovnani__cena">39 200 Kč</span>
+        <span class="srovnani__pruh" aria-hidden="true"><span style="width:97.1%"></span></span>
+        <a class="srovnani__odkaz" href="/ekopaliva-vit/poptavka/?zbozi=ruf-hard&jednotka=paleta&mnozstvi=3">Poptat<span class="skryte"> brikety ruf hard</span></a>
+      </li>
+      <li class="srovnani__radek">
+        <span class="srovnani__nazev">Brikety EXTRALONG</span>
+        <span class="srovnani__mnozstvi">3 t, asi 3 palety</span>
+        <span class="srovnani__cena">39 200 Kč</span>
+        <span class="srovnani__pruh" aria-hidden="true"><span style="width:97.2%"></span></span>
+        <a class="srovnani__odkaz" href="/ekopaliva-vit/poptavka/?zbozi=extralong&jednotka=paleta&mnozstvi=3">Poptat<span class="skryte"> brikety extralong</span></a>
+      </li>
+      <li class="srovnani__radek">
+        <span class="srovnani__nazev">Brikety TURBO</span>
+        <span class="srovnani__mnozstvi">3,4 t, asi 3 palety</span>
+        <span class="srovnani__cena">40 300 Kč</span>
+        <span class="srovnani__pruh" aria-hidden="true"><span style="width:100.0%"></span></span>
+        <a class="srovnani__odkaz" href="/ekopaliva-vit/poptavka/?zbozi=turbo&jednotka=paleta&mnozstvi=3">Poptat<span class="skryte"> brikety turbo</span></a>
+      </li>
+    </ol></div>
+      <p class="spotreba__pozn">Ceny jsou podle našeho ceníku, bez dopravy a zálohy na palety. Dřevo počítáme v délce 33 cm a s vlhkostí kolem 20 %.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="pruh pruh--piliny" aria-labelledby="prepocet-nadpis">
+  <div class="obal">
+    <div class="text">
+      <h2 id="prepocet-nadpis">Přepočet paliv</h2>
+      <p>Kolik je tuna briket v metrech dřeva? Zadejte množství jednoho paliva a uvidíte, kolik jiného paliva dá stejné teplo.</p>
+      <form class="prepocet" id="prepocet" novalidate>
+        <label class="pole prepocet__mnozstvi"><span>Množství</span><input type="number" name="mnozstvi" min="0" max="1000" step="0.5" value="1" inputmode="decimal"></label>
+        <label class="pole prepocet__palivo"><span>Palivo</span><select name="zdroj"><option value="tvrde-sypane">sprm – tvrdé dřevo sypané</option><option value="tvrde-skladane">prm – tvrdé dřevo v paletě</option><option value="mekke-sypane">sprm – měkké dřevo sypané</option><option value="mekke-skladane">prm – měkké dřevo v paletě</option><option value="ruf-hard|t" selected>t – brikety ruf hard</option><option value="ruf-hard|paleta">paleta (960 kg) – brikety ruf hard</option><option value="turbo|t">t – brikety turbo</option><option value="turbo|paleta">paleta (1 000 kg) – brikety turbo</option><option value="extralong|t">t – brikety extralong</option><option value="extralong|paleta">paleta (1 000 kg) – brikety extralong</option><option value="standard|t">t – pelety standard</option><option value="standard|paleta">paleta (1 050 kg) – pelety standard</option><option value="classic|t">t – pelety classic a1</option><option value="classic|paleta">paleta (1 050 kg) – pelety classic a1</option><option value="top|t">t – pelety top a1</option><option value="top|paleta">paleta (1 050 kg) – pelety top a1</option></select></label>
+      </form>
+      <div id="prepocet-vysledek" aria-live="polite">
+    <p class="prepocet__teplo">To je asi <strong>4 720 kWh</strong> tepla v palivu. Stejné teplo dá:</p>
+    <div class="tabulka-obal"><table class="tabulka tabulka--prepocet">
+      <thead><tr><th scope="col">Palivo</th><th scope="col">Množství</th><th scope="col">Cena</th></tr></thead>
+      <tbody><tr><th scope="row">Tvrdé dřevo sypané</th><td>4 sprm</td><td>6 800 Kč</td></tr><tr><th scope="row">Tvrdé dřevo v paletě</th><td>2,5 prm, asi 2 palety</td><td>8 400 Kč</td></tr><tr><th scope="row">Měkké dřevo sypané</th><td>5,5 sprm</td><td>8 000 Kč</td></tr><tr><th scope="row">Měkké dřevo v paletě</th><td>3,5 prm, asi 2 palety</td><td>9 600 Kč</td></tr><tr class="tabulka__zdroj"><th scope="row">Brikety RUF HARD</th><td>1 t, asi 1 paleta</td><td>11 900 Kč</td></tr><tr><th scope="row">Brikety TURBO</th><td>1 t, asi 1 paleta</td><td>12 400 Kč</td></tr><tr><th scope="row">Brikety EXTRALONG</th><td>920 kg, asi 1 paleta</td><td>12 000 Kč</td></tr><tr><th scope="row">Pelety STANDARD</th><td>1,1 t, asi 1 paleta</td><td>11 300 Kč</td></tr><tr><th scope="row">Pelety CLASSIC A1</th><td>1 t, asi 1 paleta</td><td>13 000 Kč</td></tr><tr><th scope="row">Pelety TOP A1</th><td>1 t, asi 1 paleta</td><td>13 000 Kč</td></tr></tbody>
+    </table></div></div>
+      <p class="pozn">Přepočet porovnává teplo, které je v palivu. Kolik z něj dostanete do domu, záleží na kamnech nebo kotli.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pruh" aria-labelledby="teplo-nadpis">
+  <div class="obal">
+    <div class="text">
+      <h2 id="teplo-nadpis">Kolik tepla je v palivu a kolik stojí</h2>
+      <p>Cena za kilowatthodinu ukazuje, co vás teplo opravdu stojí. Metr tvrdého dřeva je dražší než metr měkkého, ale dá víc tepla.</p>
+      <div class="tabulka-obal"><table class="tabulka tabulka--teplo">
+        <thead><tr><th scope="col">Palivo</th><th scope="col" class="jen-siroke">Váha</th><th scope="col">Teplo</th><th scope="col">Cena</th><th scope="col">Za kWh</th></tr></thead>
+        <tbody><tr><th scope="row">Tvrdé dřevo sypané<span>1 sprm</span></th><td class="jen-siroke">305 kg</td><td>1 180 kWh</td><td>1 700 Kč</td><td>1,45 Kč</td></tr><tr><th scope="row">Tvrdé dřevo v paletě<span>1 prm</span></th><td class="jen-siroke">490 kg</td><td>1 880 kWh</td><td>3 350 Kč</td><td>1,78 Kč</td></tr><tr><th scope="row">Měkké dřevo sypané<span>1 sprm</span></th><td class="jen-siroke">205 kg</td><td>830 kWh</td><td>1 400 Kč</td><td>1,69 Kč</td></tr><tr><th scope="row">Měkké dřevo v paletě<span>1 prm</span></th><td class="jen-siroke">330 kg</td><td>1 330 kWh</td><td>2 700 Kč</td><td>2,03 Kč</td></tr><tr><th scope="row">Brikety RUF HARD<span>1 t</span></th><td class="jen-siroke">1 000 kg</td><td>4 720 kWh</td><td>11 900 Kč</td><td>2,52 Kč</td></tr><tr><th scope="row">Brikety TURBO<span>1 t</span></th><td class="jen-siroke">1 000 kg</td><td>4 580 kWh</td><td>11 900 Kč</td><td>2,6 Kč</td></tr><tr><th scope="row">Brikety EXTRALONG<span>1 t</span></th><td class="jen-siroke">1 000 kg</td><td>5 110 kWh</td><td>12 900 Kč</td><td>2,52 Kč</td></tr><tr><th scope="row">Pelety STANDARD<span>1 t</span></th><td class="jen-siroke">1 000 kg</td><td>4 440 kWh</td><td>10 600 Kč</td><td>2,39 Kč</td></tr><tr><th scope="row">Pelety CLASSIC A1<span>1 t</span></th><td class="jen-siroke">1 000 kg</td><td>4 580 kWh</td><td>12 533 Kč</td><td>2,73 Kč</td></tr><tr><th scope="row">Pelety TOP A1<span>1 t</span></th><td class="jen-siroke">1 000 kg</td><td>4 720 kWh</td><td>12 933 Kč</td><td>2,74 Kč</td></tr></tbody>
+      </table></div>
+      <p class="pozn">Dřevo je v délce 33 cm s vlhkostí kolem 20 %. U briket a pelet počítáme s výhřevností od výrobce, u pelet CLASSIC s nejnižší hodnotou podle normy ENplus (16,5 MJ/kg).</p>
+
+      <h2>Z čeho kalkulačka počítá</h2>
+      <p>Nejdřív odhadne, kolik tepla dům za rok potřebuje. Plochu vynásobí typickou spotřebou podle stáří a zateplení domu a upraví ji podle polohy. Na Tišnovsku je zima asi o desetinu delší a studenější než v Brně, na Vysočině o pětinu. Pak teplo vydělí účinností kamen nebo kotle a přepočítá ho na jednotlivá paliva.</p>
+      <div class="tabulka-obal"><table class="tabulka">
+        <caption>Potřeba tepla na vytápění za rok</caption>
+        <thead><tr><th scope="col">Dům</th><th scope="col">Na 1 m²</th></tr></thead>
+        <tbody><tr><th scope="row">Nízkoenergetický dům</th><td>40 kWh</td></tr><tr><th scope="row">Novostavba po roce 2010</th><td>60 kWh</td></tr><tr><th scope="row">Starší dům, zateplený, nová okna</th><td>100 kWh</td></tr><tr><th scope="row">Dům z let 1990–2010, nezateplený</th><td>140 kWh</td></tr><tr><th scope="row">Dům ze 60. až 80. let, nezateplený</th><td>200 kWh</td></tr><tr><th scope="row">Starý dům nebo chalupa z kamene či cihel</th><td>250 kWh</td></tr></tbody>
+      </table></div>
+      <div class="tabulka-obal"><table class="tabulka">
+        <caption>Kolik tepla z paliva spotřebič využije</caption>
+        <thead><tr><th scope="col">Spotřebič</th><th scope="col">Účinnost</th></tr></thead>
+        <tbody><tr><th scope="row">Zplyňovací kotel na dřevo</th><td>85 %</td></tr><tr><th scope="row">Starší kotel na dřevo (prohořívací)</th><td>70 %</td></tr><tr><th scope="row">Krbová kamna nebo krbová vložka</th><td>75 %</td></tr><tr><th scope="row">Kachlová nebo akumulační kamna</th><td>80 %</td></tr><tr><th scope="row">Otevřený krb bez dvířek</th><td>15 %</td></tr><tr><th scope="row">Peletový kotel</th><td>90 %</td></tr><tr><th scope="row">Peletová kamna</th><td>88 %</td></tr></tbody>
+      </table></div>
+      <p>Když kamny jen přitápíte, počítáme s částí potřeby tepla: každý večer nebo na víkendové chalupě asi třetina, při občasném přitápění asi sedmina. Ohřev teplé vody přidá asi 640 kWh na osobu za topnou sezónu.</p>
+      <p>Hodnoty vycházejí z těchto zdrojů:</p>
+      <ul class="zdroje"><li><a href="https://lfl.bayern.de/mam/cms04/service/dateien/mb12_energiegehalt-2024_rz_web_bf.pdf" rel="noopener">LWF Bayern: Der Energieinhalt von Holz (Merkblatt 12, 2024)</a></li><li><a href="https://lwf.bayern.de/mam/cms04/service/dateien/mb20_scheitholz_2025_rz_web_bf.pdf" rel="noopener">LWF Bayern: Scheitholz (Merkblatt 20, 2025)</a></li><li><a href="https://www.tzb-info.cz/tabulky-a-vypocty/12-vyhrevnosti-a-merne-jednotky-palivoveho-dreva" rel="noopener">TZB-info: Výhřevnosti a měrné jednotky palivového dřeva</a></li><li><a href="https://efekt.gov.cz/upload/7799f3fd595eeee1fa66875530f33e8a/Brozura_Energeticka_narocnost_budov.pdf" rel="noopener">EkoWATT pro MPO: Energetická náročnost budov</a></li><li><a href="https://www.tzb-info.cz/tabulky-a-vypocty/103-vypocet-denostupnu" rel="noopener">TZB-info: Výpočet denostupňů</a></li><li><a href="https://www.tzb-info.cz/energeticka-narocnost-budov/6839-potreba-vody-a-tepla-pro-pripravu-teple-vody" rel="noopener">TZB-info: Potřeba vody a tepla pro přípravu teplé vody</a></li><li><a href="https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32015R1185" rel="noopener">Nařízení EU 2015/1185 o lokálních topidlech</a></li><li><a href="https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32015R1189" rel="noopener">Nařízení EU 2015/1189 o kotlích na tuhá paliva</a></li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="pruh pruh--piliny" aria-labelledby="dotazy-nadpis">
+  <div class="obal">
+    <h2 id="dotazy-nadpis">Časté dotazy</h2>
+    <div class="dotazy">
+      <details><summary>Kolik metrů dřeva odpovídá tuně briket?</summary><p>Tuna briket RUF HARD dá asi 4 720 kWh tepla. To je zhruba 2,5 prm skládaného tvrdého dřeva, 4 sprm sypaného tvrdého dřeva nebo 3,5 prm měkkého dřeva.</p></details>
+      <details><summary>Co je levnější, dřevo, nebo brikety?</summary><p>Za stejné teplo vychází nejlevněji sypané tvrdé dřevo, asi 1,45 Kč za kWh. Skládané tvrdé dřevo stojí asi 1,78 Kč, brikety RUF asi 2,52 Kč a pelety 2,39 až 2,74 Kč za kWh. Brikety a pelety platíte za pohodlí: jsou suché, zaberou málo místa a nechají málo popela.</p></details>
+      <details><summary>Kolik dřeva spálí krbová kamna, když jimi jen přitápím?</summary><p>V zatepleném domě o 120 m² na Tišnovsku, kde se kamny topí každý večer, je to asi 3 prm tvrdého dřeva za zimu. Když kamna vytopí většinu domu, počítejte s dvojnásobkem.</p></details>
+      <details><summary>Jak přesná je kalkulačka?</summary><p>Je to odhad. Skutečná spotřeba se může lišit o pětinu i víc podle toho, jak teplo doma chcete, jak často větráte a jak suché je dřevo. Vlhké dřevo dá i o třetinu méně tepla.</p></details>
+      <details><summary>Kolik váží metr dřeva?</summary><p>Prostorový metr suchého tvrdého dřeva (buk) váží asi 490 kg, sypaný metr asi 305 kg. Metr měkkého dřeva (smrk) váží asi 330 kg, sypaný asi 205 kg.</p></details>
+    </div>
+  </div>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kolik metrů dřeva odpovídá tuně briket?","acceptedAnswer":{"@type":"Answer","text":"Tuna briket RUF HARD dá asi 4 720 kWh tepla. To je zhruba 2,5 prm skládaného tvrdého dřeva, 4 sprm sypaného tvrdého dřeva nebo 3,5 prm měkkého dřeva."}},{"@type":"Question","name":"Co je levnější, dřevo, nebo brikety?","acceptedAnswer":{"@type":"Answer","text":"Za stejné teplo vychází nejlevněji sypané tvrdé dřevo, asi 1,45 Kč za kWh. Skládané tvrdé dřevo stojí asi 1,78 Kč, brikety RUF asi 2,52 Kč a pelety 2,39 až 2,74 Kč za kWh. Brikety a pelety platíte za pohodlí: jsou suché, zaberou málo místa a nechají málo popela."}},{"@type":"Question","name":"Kolik dřeva spálí krbová kamna, když jimi jen přitápím?","acceptedAnswer":{"@type":"Answer","text":"V zatepleném domě o 120 m² na Tišnovsku, kde se kamny topí každý večer, je to asi 3 prm tvrdého dřeva za zimu. Když kamna vytopí většinu domu, počítejte s dvojnásobkem."}},{"@type":"Question","name":"Jak přesná je kalkulačka?","acceptedAnswer":{"@type":"Answer","text":"Je to odhad. Skutečná spotřeba se může lišit o pětinu i víc podle toho, jak teplo doma chcete, jak často větráte a jak suché je dřevo. Vlhké dřevo dá i o třetinu méně tepla."}},{"@type":"Question","name":"Kolik váží metr dřeva?","acceptedAnswer":{"@type":"Answer","text":"Prostorový metr suchého tvrdého dřeva (buk) váží asi 490 kg, sypaný metr asi 305 kg. Metr měkkého dřeva (smrk) váží asi 330 kg, sypaný asi 205 kg."}}]}</script>
+</section>
+<section class="vyzva">
+  <div class="obal vyzva__in">
+    <p>Víte, kolik budete potřebovat?</p>
+    <a class="tlacitko tlacitko--uhel" href="/ekopaliva-vit/poptavka/">Spočítat cenu</a>
+    <a class="tlacitko tlacitko--obrys" href="tel:+420608827301">Zavolat 608 827 301</a>
+  </div>
+</section>
+<script id="data-spotreba" type="application/json">{"drevo":{"tvrde":{"nazev":"Tvrdé dřevo","druh":"nejméně 4/5 buk, zbytek habr, dub, jasan","sypane":{"25":1800,"33":1700,"45":1700,"50":1700},"skladane":{"25":3450,"33":3350,"45":3300,"50":3300}},"mekke":{"nazev":"Měkké dřevo","druh":"smrk, borovice, modřín","sypane":{"25":1500,"33":1400,"45":1400,"50":1400},"skladane":{"25":2800,"33":2700,"45":2650,"50":2650}}},"brikety":[{"id":"ruf-hard","nazev":"RUF HARD","baleni":"10 kg","cena":119,"naPalete":96,"vyhrevnost":"17 MJ/kg"},{"id":"turbo","nazev":"TURBO","baleni":"10 kg","cena":119,"naPalete":100,"vyhrevnost":"16,5 MJ/kg"},{"id":"extralong","nazev":"EXTRALONG","baleni":"10 kg","cena":129,"naPalete":100,"vyhrevnost":"18,4 MJ/kg"}],"pelety":[{"id":"standard","nazev":"STANDARD","baleni":"15 kg","cena":159,"naPalete":70,"vyhrevnost":"16 MJ/kg"},{"id":"classic","nazev":"CLASSIC A1","baleni":"15 kg","cena":188,"naPalete":70,"vyhrevnost":null},{"id":"top","nazev":"TOP A1","baleni":"15 kg","cena":194,"naPalete":70,"vyhrevnost":"17 MJ/kg"}],"paletaDrevoPrsm":1.5}</script>
+<script type="module" src="/ekopaliva-vit/assets/spotreba.js?v=ed642800"></script>
+</main>
+<footer class="paticka">
+  <div class="paticka__in">
+    <div>
+      <p class="paticka__znacka"><svg class="plamen" viewBox="0 0 24 32" aria-hidden="true"><path d="M12 1c1 6-6 9-6 17a6 6 0 0 0 12 0c0-3-1.5-5-3-7 0 3-1 4-2.5 4C14 11 13 6 12 1Z" fill="#e2462b"/><path d="M12.5 16c.4 2.6-2.5 3.8-2.5 6.6a2.5 2.5 0 0 0 5 0c0-1.4-.7-2.4-1.3-3.2 0 1.2-.4 1.6-1 1.6.6-1.8.3-3.4-.2-5Z" fill="#f6c453"/></svg>Ekopaliva Vít</p>
+      <p>Palivové dřevo, brikety a pelety z Lomničky u Tišnova. Rozvážíme vlastními auty.</p>
+    </div>
+    <div>
+      <h2>Dřevo</h2>
+      <p>Libor Vít<br><a href="tel:+420608827301">608 827 301</a><br><a href="mailto:vitlibor@centrum.cz">vitlibor@centrum.cz</a></p>
+    </div>
+    <div>
+      <h2>Brikety a pelety</h2>
+      <p>Jana Vítová<br><a href="tel:+420774867674">774 867 674</a><br><a href="mailto:vitovajana@centrum.cz">vitovajana@centrum.cz</a></p>
+    </div>
+    <div>
+      <h2>Kde nás najdete</h2>
+      <p>Lomnička u Tišnova, areál bývalého ZD<br>Po–Pá 8:00–16:00, o víkendu zavřeno</p>
+    </div>
+  </div>
+  <nav class="paticka__rady" aria-label="Rady k topení">
+    <h2><a href="/ekopaliva-vit/rady/">Rady k topení</a></h2>
+    <ul><li><a href="/ekopaliva-vit/kalkulacka-spotreby/">Kalkulačka spotřeby paliva</a></li><li><a href="/ekopaliva-vit/rady/sypany-nebo-skladany-metr/">Sypaný a skládaný metr</a></li><li><a href="/ekopaliva-vit/rady/jake-drevo-do-krbu-kamen-kotle/">Jaké dřevo do krbu a kamen</a></li><li><a href="/ekopaliva-vit/rady/vyhrevnost-drevin/">Výhřevnost dřevin</a></li><li><a href="/ekopaliva-vit/rady/jak-skladovat-palivove-drevo/">Jak skladovat dřevo</a></li><li><a href="/ekopaliva-vit/rady/brikety-nebo-pelety/">Brikety, pelety, nebo dřevo</a></li><li><a href="/ekopaliva-vit/rady/cena-palivoveho-dreva/">Cena palivového dřeva</a></li><li><a href="/ekopaliva-vit/rady/kolik-dreva-na-zimu/">Kolik dřeva na zimu</a></li><li><a href="/ekopaliva-vit/rady/jak-poznat-suche-drevo/">Jak poznat suché dřevo</a></li><li><a href="/ekopaliva-vit/rady/brikety-ruf-nebo-turbo/">Brikety RUF, nebo TURBO</a></li></ul>
+  </nav>
+  <div class="paticka__spodek">
+    <p>Libor Vít, IČO 42316901, DIČ CZ6506280594</p>
+    <p><a href="/ekopaliva-vit/podminky/">Obchodní podmínky a ochrana údajů</a> <a href="https://www.facebook.com/ekopalivavit" rel="noopener">Facebook</a> <a href="https://www.paletyvit.cz/" rel="noopener">Palety Vít</a></p>
+  </div>
+</footer>
+<div class="mobilni-lista">
+  <a class="tlacitko tlacitko--uhel" href="tel:+420608827301">Zavolat</a>
+  <a class="tlacitko tlacitko--svetle" href="/ekopaliva-vit/poptavka/">Spočítat cenu</a>
+</div>
+<script src="/ekopaliva-vit/assets/web.js?v=ed642800" defer></script>
+</body>
+</html>

@@ -207,7 +207,13 @@
   form.addEventListener("input", (e) => { if (e.target.closest(".krok") && !e.target.closest(".polozka")) prepocitej(); });
   form.addEventListener("change", prepocitej);
 
-  const z = new URLSearchParams(location.search).get("zbozi");
+  const q = new URLSearchParams(location.search);
+  const z = q.get("zbozi");
   pridejRadek(z ?? undefined);
+  const r0 = seznam.querySelector(".polozka");
+  if (r0 && q.get("jednotka")) { const j = r0.querySelectorAll("select")[1]; if ([...j.options].some((o) => o.value === q.get("jednotka"))) j.value = q.get("jednotka"); }
+  const m0 = parseInt(q.get("mnozstvi"), 10);
+  if (r0 && m0 > 0 && m0 <= 500) r0.querySelector("input").value = m0;
+  prepocitej();
   document.getElementById("pridat").addEventListener("click", () => pridejRadek("podpalovac"));
 })();
