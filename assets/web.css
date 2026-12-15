@@ -493,3 +493,27 @@ select:disabled { appearance: none; background: transparent; border-color: trans
 }
 @media (prefers-reduced-motion: reduce) { .srovnani__pruh span { transition: none; } }
 @media (max-width: 560px) { .tabulka--teplo { font-size: 0.94rem; } }
+
+/* ── zkrácená kalkulačka na úvodu ── */
+.spotreba--mini { align-items: center; }
+.spotreba--mini h2 { margin-top: 0; }
+.mini { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 0 1rem; margin-top: 1.5rem; }
+.mini .pole:last-child { grid-column: 1 / -1; }
+.spotreba__mezinadpis--prvni { margin-top: 0; margin-bottom: 0.75rem; }
+.mini__akce { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center; margin: 1.5rem 0 0; }
+.mini__vic { color: var(--lime); }
+.mini__vic:hover { color: var(--lime-2); }
+@media (max-width: 560px) { .mini { grid-template-columns: 1fr; } }
+.pruh .spotreba__vysledek .tlacitko--uhel { background: var(--lime); color: var(--les-2); }
+.pruh .spotreba__vysledek .tlacitko--uhel:hover { background: var(--lime-2); }
+
+/* ── vozíme k vám? ── */
+.dosah { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: end; margin-top: 1.5rem; }
+.dosah__pole { flex: 1 1 14rem; margin-bottom: 0; }
+.dosah .tlacitko { min-height: 3rem; }
+.dosah__vysledek { margin: 1rem 0 0; min-height: 1.6em; font-weight: 500; }
+.dosah__vysledek--ano, .dosah__vysledek--ne, .dosah__vysledek--castecne, .dosah__vysledek--nevime { padding: 0.875rem 1rem; border-radius: var(--r); border: 1px solid var(--cara); background: var(--bila); }
+.dosah__vysledek--ano { border-color: #9ccf7a; background: #e6f3da; }
+.dosah__vysledek--ne { border-color: #e2c59b; background: #fbf3e6; }
+.napoveda[data-stav="ne"] { color: #8a4b0f; font-weight: 500; }
+.dosah__vysledek + p { margin-top: 1rem; }

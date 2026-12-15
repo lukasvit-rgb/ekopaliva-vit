@@ -99,7 +99,7 @@ export function radek(p, kwh) {
 
 /* ── texty ── */
 export const cislo = (n, des = 1) => new Intl.NumberFormat("cs-CZ", { maximumFractionDigits: des }).format(n);
-export const kc = (n) => new Intl.NumberFormat("cs-CZ").format(Math.round(n)) + " Kč";
+export const kc = (n) => new Intl.NumberFormat("cs-CZ").format(Math.round(n)) + "\u00a0Kč";
 const kcZhruba = (n) => kc(n >= 1000 ? Math.round(n / 100) * 100 : Math.round(n / 10) * 10);
 const metry = (n) => (n < 10 ? Math.max(0.5, Math.round(n * 2) / 2) : Math.round(n));
 const sklon = (n, [a, b, c]) => (n === 1 ? a : n >= 2 && n <= 4 ? b : c);
@@ -175,12 +175,46 @@ export function prepocetHtml(v) {
     </table></div>`;
 }
 
+/* ── zkrácená kalkulačka na úvodu ── */
+export function miniHtml(v, vstup) {
+  const h = hlavniText(v);
+  const nej = v.radky[0];
+  const q = new URLSearchParams({ plocha: vstup.plocha, dum: vstup.dum, spotrebic: vstup.spotrebic });
+  return `
+    <p class="spotreba__hlavni"><strong>${h.cislo}</strong> ${h.co}</p>
+    <p class="spotreba__teplo">Nejlevněji vás vyjde ${nej.p.nazev.toLowerCase()}: ${mnozstviText(nej)}, asi ${kcZhruba(nej.cena)} za rok.</p>
+    <p class="mini__akce"><a class="tlacitko tlacitko--uhel" href="${odkazPoptavka(nej)}">Poptat ${nej.p.nazev.toLowerCase()}</a>
+    <a class="mini__vic" href="/kalkulacka-spotreby/?${q}">Porovnat všechna paliva</a></p>`;
+}
+
 /* ── stránka v prohlížeči ── */
+function spustMini(c) {
+  const form = document.getElementById("spotreba-mini");
+  if (!form) return;
+  const vystup = document.getElementById("mini-vysledek");
+  const prepocitej = () => {
+    const f = form.elements;
+    const vstup = { ...VYCHOZI, plocha: f.plocha.value, dum: f.dum.value, spotrebic: f.spotrebic.value };
+    vystup.innerHTML = miniHtml(spocitej(c, vstup), vstup);
+  };
+  form.addEventListener("input", prepocitej);
+  form.addEventListener("change", prepocitej);
+  form.addEventListener("submit", (e) => e.preventDefault());
+  prepocitej();
+}
+
 function spust() {
   const data = document.getElementById("data-spotreba");
   if (!data) return;
   const c = JSON.parse(data.textContent);
+  spustMini(c);
   const form = document.getElementById("spotreba");
+  if (!form) return;
+  const q = new URLSearchParams(location.search);
+  for (const k of ["plocha", "dum", "spotrebic"]) if (q.get(k) && form.elements[k]) {
+    const el = form.elements[k];
+    if (el.tagName !== "SELECT" || [...el.options].some((o) => o.value === q.get(k))) el.value = q.get(k);
+  }
   const vystup = document.getElementById("spotreba-vysledek");
   const vodaPole = document.getElementById("voda-osob");
   const prepocetForm = document.getElementById("prepocet");

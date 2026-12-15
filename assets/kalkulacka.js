@@ -1,6 +1,6 @@
 // Kalkulačka ceny a odeslání poptávky (Ekopaliva Vít)
 (() => {
-  const { c, obce } = JSON.parse(document.getElementById("data-cenik").textContent);
+  const { c } = JSON.parse(document.getElementById("data-cenik").textContent);
   const form = document.getElementById("poptavka");
   const seznam = document.getElementById("polozky");
   const souhrn = document.getElementById("souhrn");
@@ -13,7 +13,6 @@
   const kc = (n) => new Intl.NumberFormat("cs-CZ").format(Math.round(n)) + " Kč";
   const cislo = (n) => String(n).replace(".", ",");
   const normal = (s) => s.toLocaleLowerCase("cs").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\s+/g, " ").trim();
-  const mapaObci = new Map(obce.map(([o, km]) => [normal(o), { obec: o, km }]));
 
   /* ── katalog zboží ── */
   const katalog = [];
@@ -96,9 +95,8 @@
 
   /* ── obec a doprava ── */
   function najdiObec() {
-    const v = normal(obecInput.value);
-    if (!v) return null;
-    return mapaObci.get(v) ?? mapaObci.get(v.replace(/^(.*?)(,.*)$/, "$1")) ?? null;
+    if (!obecInput.value.trim() || !window.ekoDosah) return null;
+    return window.ekoDosah.hned(obecInput.value);
   }
 
   let posledni = null;
@@ -113,19 +111,20 @@
     const zbozi = radky.reduce((a, x) => a + x.cena, 0);
     const zaloha = radky.reduce((a, x) => a + x.zaloha, 0);
     const sypane = radky.filter((x) => x.k.sypane).reduce((a, x) => a + x.m, 0);
-    const obec = dovoz ? najdiObec() : null;
+    const dosah = dovoz ? najdiObec() : null;
+    const obec = dosah?.misto ?? null;
 
     let doprava = null, dopravaText = "";
     if (!dovoz) dopravaText = "Vyzvednete si v Lomničce";
     else if (!obecInput.value.trim()) dopravaText = "Vyplňte obec";
+    else if (dosah?.stav === "ne") dopravaText = "Tam bohužel nevozíme";
     else if (!obec) dopravaText = "Cenu řekneme po telefonu";
-    else dopravaText = `${cislo(obec.km)} km z Lomničky, cenu řekneme po telefonu`;
+    else dopravaText = `${cislo(Math.round(obec.km))} km z Lomničky, cenu řekneme po telefonu`;
     const slozeni = ruka ? palet * c.doprava.slozeniRukouPaleta : 0;
 
     if (dovoz && obecInput.value.trim()) {
-      obecInfo.textContent = obec
-        ? `${obec.obec}: ${cislo(obec.km)} km po silnici z Lomničky.`
-        : "Tuhle obec v seznamu nemáme. Nevadí, dopravu domluvíme po telefonu.";
+      obecInfo.textContent = dosah ? dosah.text : "";
+      obecInfo.dataset.stav = dosah?.stav ?? "";
     } else obecInfo.textContent = "";
 
     const upozorneni = [];
@@ -216,4 +215,8 @@
   if (r0 && m0 > 0 && m0 <= 500) r0.querySelector("input").value = m0;
   prepocitej();
   document.getElementById("pridat").addEventListener("click", () => pridejRadek("podpalovac"));
+  if (window.ekoDosah) {
+    window.ekoDosah.naseptavac(document.getElementById("obce"));
+    window.ekoDosah.pripraveno.then(prepocitej);
+  }
 })();
