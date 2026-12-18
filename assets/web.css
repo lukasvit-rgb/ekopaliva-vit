@@ -517,3 +517,15 @@ select:disabled { appearance: none; background: transparent; border-color: trans
 .dosah__vysledek--ne { border-color: #e2c59b; background: #fbf3e6; }
 .napoveda[data-stav="ne"] { color: #8a4b0f; font-weight: 500; }
 .dosah__vysledek + p { margin-top: 1rem; }
+
+/* ── stránky měst ── */
+.dva-sloupce--nahore { align-items: start; }
+.mista { list-style: none; padding: 0; margin: 1rem 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: 0.25rem 1rem; }
+.mista li { display: flex; justify-content: space-between; gap: 0.5rem; padding: 0.35rem 0; border-bottom: 1px solid var(--cara); font-size: 0.97rem; }
+.mista span { color: var(--kura-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.dalsi { list-style: none; padding: 0; margin: 1.25rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
+.dalsi a { display: block; height: 100%; padding: 1.25rem 1.5rem; background: var(--bila); border: 1px solid var(--cara); border-radius: var(--r-karta); color: var(--kura); text-decoration: none; transition: border-color 0.15s ease; }
+.dalsi a:hover { border-color: var(--zelena); }
+.dalsi strong { display: block; font-size: 1.1rem; margin-bottom: 0.25rem; color: var(--zelena); }
+.dalsi span { color: var(--kura-2); }
+@media (max-width: 480px) { .mista { grid-template-columns: 1fr 1fr; } .mista li { font-size: 0.88rem; } }

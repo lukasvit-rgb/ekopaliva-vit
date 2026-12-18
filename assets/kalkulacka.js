@@ -213,6 +213,8 @@
   if (r0 && q.get("jednotka")) { const j = r0.querySelectorAll("select")[1]; if ([...j.options].some((o) => o.value === q.get("jednotka"))) j.value = q.get("jednotka"); }
   const m0 = parseInt(q.get("mnozstvi"), 10);
   if (r0 && m0 > 0 && m0 <= 500) r0.querySelector("input").value = m0;
+  const o0 = (q.get("obec") || "").trim();
+  if (o0 && o0.length <= 60) obecInput.value = o0;
   prepocitej();
   document.getElementById("pridat").addEventListener("click", () => pridejRadek("podpalovac"));
   if (window.ekoDosah) {
